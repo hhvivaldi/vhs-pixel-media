@@ -6,3 +6,4 @@ Este repositorio solo sirve de alojamiento público para que el programador de p
 | # | Episodio | Carpeta |
 |---|----------|---------|
 | 05 | Cerradura | `05-cerradura/` |
+| 23 | Cerilla | `23-cerilla/` |
